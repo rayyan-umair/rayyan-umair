@@ -1,14 +1,11 @@
 # Rayyan Umair
 
-*Technology evolves quickly. Responsibility does not.*
-
-GRC and Cybersecurity. Security Architecture in progress.
+Cybersecurity & AI | Governance & Compliance | Risk & Assurance | Audit & Accountability
 
 ```
 LOCATION       Greater Toronto Area, Canada
 STUDYING       Computer and Information Systems Security & Governance
 CERTIFIED      Security+, Network+, CySA+ (in progress), Google Cybersecurity, ITIL Foundation
-FOCUS          Cybersecurity & AI | Governance, Risk & Compliance
 ```
 
 ---
